@@ -1,13 +1,26 @@
-# Pull up a stool. I’m Andy Suwardana.
+![Andy Suwardana — Wonder. Ask questions. Explore.](./profile-banner.png)
 
-Mind the short leg on that one. I keep meaning to mend it, but there’s always a game I’d sooner be making.
+# Pull up a stool. Mind the short leg.
 
-I founded **Lunar Interactive**, and my trade is multimedia engineering. At **Telkom University** I studied Multimedia Engineering Technology and made educational and interactive games. I designed the story and learning mechanics for a 3D game where players practise English by speaking aloud. It took our team to the **GEMASTIK 2023** game development finals. For my capstone, **INMOTION**, I directed a racing game where turning a Logitech G29 wheel steers an actual RC car around a track we built. Take a corner badly and somebody has to get up and fetch the car.
+- I’m **Andy Suwardana**, founder of **Lunar Interactive**. Multimedia engineering is my trade. I keep meaning to mend that stool, but there’s always a game I’d sooner be making.
 
-In 2024, an IISMA award took me from Indonesia to **Tomsk State University** for four months. At Tomsk I studied graphic design, print design, and web design, along with photography, HR marketing, and journalism. A Siberian winter makes a fine tutor in photography. You learn to frame a shot quickly when taking it means pulling off a mitten. I’d make the journey again for the friends I made there. I’d pack a better pair of mittens, mind.
+## Telkom University · Multimedia Engineering Technology
 
-At **Pillar Technology**, I worked on both ends of a field engineer’s day. I mapped user flows, drew wireframes, and built interactive prototypes in **Figma** for an Android app that records cellular signals and a web dashboard where engineers can filter those readings on a map. I wrote the manuals for both.
+- **Educational game design.** I designed the story and learning mechanics for a 3D game where players practise English by speaking aloud. It earned our team a place in the **GEMASTIK 2023** game development finals.
+- **INMOTION.** For my capstone, I directed an interactive racing game that lets you steer a real RC car with a **Logitech G29** wheel. We built the track ourselves. Take a corner badly and somebody has to get up and fetch the car.
 
-A jack of all trades, you say? Aye. I can shoot the portraits, lay out the posters in **Adobe Photoshop**, lend a hand in **Canva**, and work out why nobody can find the blasted button. As for that stool, you’d best ask a carpenter.
+## Tomsk State University · IISMA exchange, 2024
+
+- **Digital media.** An IISMA award took me from Indonesia to Tomsk for four months. There I studied graphic, print, and web design, along with photography, HR marketing, and journalism.
+- **Winter photography.** A Siberian winter teaches you to frame a shot quickly. Take off a mitten and see how long you fancy arguing over the composition. I’d go back for the friends I made there. I’d pack better mittens.
+
+## Pillar Technology · UI/UX design
+
+- **Fieldwork.** I mapped user flows, drew wireframes, and built interactive **Figma** prototypes for an Android app that records cellular signals out in the field.
+- **Back at the desk.** I designed the companion web dashboard so engineers could filter the readings and find a cell on a map. I wrote the manuals for both tools.
+
+## Tools of the trade
+
+- **Figma, Adobe Photoshop, and Canva.** I can work out why nobody can find the blasted button, shoot the portrait, and lay out the poster. A jack of all trades, you say? Aye. Though for that stool, you’d best ask a carpenter.
 
 [Come say hello on LinkedIn.](https://www.linkedin.com/in/andy-suwardana-468406252/)
